@@ -1,0 +1,28 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+
+# Data artifacts (regenerate locally)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.streamlit/secrets.toml
+
+# SpaCy models downloaded locally
+*.whl
